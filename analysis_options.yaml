@@ -1,0 +1,12 @@
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+include: package:flutter_lints/flutter.yaml
+linter:
+  rules:
+    prefer_single_quotes: true
+    curly_braces_in_flow_control_structures: false
+    use_key_in_widget_constructors: false
+
